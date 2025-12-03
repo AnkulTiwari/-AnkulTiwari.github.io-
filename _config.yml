@@ -1,0 +1,17 @@
+title: "Ankul Tiwari | Copywriter | Content Writer"
+description: "Portfolio website of Ankul Tiwari– Copywriter | Content Writer from Delhi, India, specializing in blogs, web content, PR, news articles, social media scripts, and guest posts."
+theme: minima
+
+author:
+  name: "Ankul Tiwari"
+  email: ankul01994@gmail.com
+
+url: "https://ankultiwari.github.io"
+github_username: Ankul Tiwari
+
+header_pages:
+  - index.md
+  - about.md
+  - services.md
+  - portfolio.md
+  - contact.md
